@@ -14,6 +14,7 @@ The experience each gain gives rises and fades beside it, so you can see what pa
 ## Configuration
 
 Settings are in `BepInEx/config/javidahmed64592.skilltracker.cfg`: turn the tracker or the experience numbers off, or change how long a skill stays on screen.
+Changes saved to the file apply straight away.
 
 ## Compatibility
 

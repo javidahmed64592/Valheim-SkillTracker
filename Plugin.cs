@@ -24,10 +24,13 @@ public class SkillTrackerPlugin : BaseUnityPlugin
         TrackerConfig.Bind(Config);
         _harmony = new Harmony(PluginGUID);
         _ = SafePatcher.PatchAll(_harmony, Config, Logger);
+
+        ConfigReload.Watch(this, Logger);
     }
 
     private void OnDestroy()
     {
+        ConfigReload.Stop();
         _harmony?.UnpatchSelf();
     }
 }
